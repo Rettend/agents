@@ -1,0 +1,28 @@
+{
+  "name": "playground-solidstart",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsgo --noEmit && vite build",
+    "typecheck": "tsgo --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@solidjs/router": "^0.15.4",
+    "@solidjs/start": "^2.0.0-alpha.1",
+    "agents": "^0.3.6",
+    "cronstrue": "^3.9.0",
+    "nanoid": "^5.1.6",
+    "nitro": "^3.0.1-alpha.1",
+    "solid-js": "^1.9.10"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.21.2",
+    "@types/node": "^24.10.1",
+    "chalk": "^5.4.1",
+    "typescript": "~5.3.3",
+    "vite": "7.1.10"
+  }
+}
